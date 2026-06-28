@@ -1,8 +1,8 @@
 {
-  "name": "nexo-chat",
+  "name": "nexo-universal-chat",
   "version": "1.0.0",
-  "main": "server.js",
+  "private": true,
   "scripts": {
-    "start": "node server.js"
+    "start": "node Server.js"
   }
 }
